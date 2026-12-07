@@ -240,10 +240,13 @@ Seasonal decorations are loaded from `assets/events/<event_name>/`. Each event f
 |-------|-------------|---------|
 | `texts` | Array of messages (one chosen randomly) | Required |
 | `color` | RGB array | `[0, 0, 0]` |
+| `dark_color` | RGB array used in dark mode TV images | `color` |
 | `font_size` | Font size in pixels | `36` |
 | `align` | Text alignment: `left`, `center`, `right` | `left` |
 
 **Note:** Date ranges can wrap around year boundaries (e.g., Dec 15 - Jan 5).
+
+**Event images must have a transparent background** (RGBA), otherwise they show as a white box on the dark mode TV image.
 
 ### Profile Processors
 

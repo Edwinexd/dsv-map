@@ -31,6 +31,7 @@
         "En dag för Sverige!"
       ],
       "color": [0, 75, 135],
+      "dark_color": [90, 160, 230],
       "font_size": 52,
       "position": "bottom-left",
       "padding": 30,

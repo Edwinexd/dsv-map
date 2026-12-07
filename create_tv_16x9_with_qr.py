@@ -324,7 +324,10 @@ def main(employee_json, output_png, title=None, bluelight_filter_force=None, dar
                             continue
                         text = random.choice(texts)
                         font_size = asset.get("font_size", 36)
-                        color = tuple(asset.get("color", [0, 0, 0]))
+                        color = asset.get("color", [0, 0, 0])
+                        if dark_mode:
+                            color = asset.get("dark_color", color)
+                        color = tuple(color)
                         font = load_font(font_size)
 
                         text_bbox = draw.textbbox((0, 0), text, font=font)

@@ -38,6 +38,7 @@
         "Peace & Joy!"
       ],
       "color": [178, 34, 34],
+      "dark_color": [235, 90, 90],
       "font_size": 52,
       "position": "bottom-left",
       "padding": 30,
